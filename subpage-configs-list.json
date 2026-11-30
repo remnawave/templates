@@ -54,6 +54,12 @@
             "author": "mugenme",
             "url": "https://raw.githubusercontent.com/remnawave/templates/refs/heads/main/by-mugenme/subscription-page/incy-happ-flclashx.json",
             "type": "SUBPAGE_CONFIG"
+        },
+        {
+            "name": "Nimb + Default Apps SubPage Config",
+            "author": "Dsavushkin",
+            "url": "https://raw.githubusercontent.com/remnawave/templates/refs/heads/main/by-savushkin/subscription-page/nimb-default.json",
+            "type": "SUBPAGE_CONFIG"
         }
     ]
 }
