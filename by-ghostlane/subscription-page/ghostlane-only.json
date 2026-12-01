@@ -319,11 +319,11 @@
                                 "fr": "Installation de l'application"
                             },
                             "description": {
-                                "en": "Install the app from Google Play. If Google Play is not working, download the APK from the releases page on GitHub: the file whose name ends in android-release.apk fits most phones.",
-                                "ru": "Установите приложение из Google Play. Если Google Play не работает, скачайте APK со страницы релизов на GitHub: файл, имя которого заканчивается на android-release.apk, подходит большинству телефонов.",
-                                "zh": "从 Google Play 安装应用。如果 Google Play 无法使用，请在 GitHub 的发布页面下载 APK：文件名以 android-release.apk 结尾的文件适用于大多数手机。",
-                                "fa": "برنامه را از Google Play نصب کنید. اگر Google Play کار نمی‌کند، فایل APK را از صفحه انتشارها در GitHub دانلود کنید: فایلی که نامش به android-release.apk ختم می‌شود برای بیشتر گوشی‌ها مناسب است.",
-                                "fr": "Installez l'app depuis Google Play. Si Google Play ne fonctionne pas, téléchargez l'APK sur la page des versions sur GitHub : le fichier dont le nom se termine par android-release.apk convient à la plupart des téléphones."
+                                "en": "Install the app from Google Play. If Google Play is not working, download the APK and open it to install the app.",
+                                "ru": "Установите приложение из Google Play. Если Google Play не работает, скачайте APK и откройте его, чтобы установить приложение.",
+                                "zh": "从 Google Play 安装应用。如果 Google Play 无法使用，请下载 APK 并打开它来安装应用。",
+                                "fa": "برنامه را از Google Play نصب کنید. اگر Google Play کار نمی‌کند، فایل APK را دانلود کنید و برای نصب برنامه آن را باز کنید.",
+                                "fr": "Installez l'app depuis Google Play. Si Google Play ne fonctionne pas, téléchargez l'APK et ouvrez-le pour installer l'app."
                             },
                             "buttons": [
                                 {
@@ -339,16 +339,16 @@
                                     "svgIconKey": "ExternalLink"
                                 },
                                 {
-                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest",
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-universal.apk",
                                     "type": "external",
                                     "text": {
-                                        "en": "APK on GitHub",
-                                        "ru": "APK на GitHub",
-                                        "zh": "GitHub 上的 APK",
-                                        "fa": "APK در GitHub",
-                                        "fr": "APK sur GitHub"
+                                        "en": "Download the APK",
+                                        "ru": "Скачать APK",
+                                        "zh": "下载 APK",
+                                        "fa": "دانلود APK",
+                                        "fr": "Télécharger l'APK"
                                     },
-                                    "svgIconKey": "ExternalLink"
+                                    "svgIconKey": "DownloadIcon"
                                 }
                             ]
                         },
@@ -433,11 +433,11 @@
                                 "fr": "Installation de l'application"
                             },
                             "description": {
-                                "en": "Install the app on the TV from Google Play, or download the APK from the releases page on GitHub. It is the same app as on a phone.",
-                                "ru": "Установите приложение на телевизор из Google Play или скачайте APK со страницы релизов на GitHub. Это то же приложение, что и на телефоне.",
-                                "zh": "在电视上从 Google Play 安装应用，或在 GitHub 的发布页面下载 APK。它与手机上的应用是同一个。",
-                                "fa": "برنامه را از Google Play روی تلویزیون نصب کنید یا فایل APK را از صفحه انتشارها در GitHub دانلود کنید. این همان برنامه گوشی است.",
-                                "fr": "Installez l'app sur la TV depuis Google Play, ou téléchargez l'APK sur la page des versions sur GitHub. C'est la même app que sur un téléphone."
+                                "en": "Install the app on the TV from Google Play, or download the APK and open it. It is the same app as on a phone.",
+                                "ru": "Установите приложение на телевизор из Google Play или скачайте APK и откройте его. Это то же приложение, что и на телефоне.",
+                                "zh": "在电视上从 Google Play 安装应用，或下载 APK 并打开它。它与手机上的应用是同一个。",
+                                "fa": "برنامه را از Google Play روی تلویزیون نصب کنید یا فایل APK را دانلود و باز کنید. این همان برنامه گوشی است.",
+                                "fr": "Installez l'app sur la TV depuis Google Play, ou téléchargez l'APK et ouvrez-le. C'est la même app que sur un téléphone."
                             },
                             "buttons": [
                                 {
@@ -453,16 +453,16 @@
                                     "svgIconKey": "ExternalLink"
                                 },
                                 {
-                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest",
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-universal.apk",
                                     "type": "external",
                                     "text": {
-                                        "en": "APK on GitHub",
-                                        "ru": "APK на GitHub",
-                                        "zh": "GitHub 上的 APK",
-                                        "fa": "APK در GitHub",
-                                        "fr": "APK sur GitHub"
+                                        "en": "Download the APK",
+                                        "ru": "Скачать APK",
+                                        "zh": "下载 APK",
+                                        "fa": "دانلود APK",
+                                        "fr": "Télécharger l'APK"
                                     },
-                                    "svgIconKey": "ExternalLink"
+                                    "svgIconKey": "DownloadIcon"
                                 }
                             ]
                         },
@@ -547,24 +547,36 @@
                                 "fr": "Installation de l'application"
                             },
                             "description": {
-                                "en": "Download the DMG for your Mac from the releases page on GitHub (arm64 for Apple silicon, amd64 for Intel), open it and move the app to Applications.",
-                                "ru": "Скачайте DMG для вашего Mac со страницы релизов на GitHub (arm64 для Apple silicon, amd64 для Intel), откройте его и перенесите приложение в «Программы».",
-                                "zh": "在 GitHub 的发布页面下载适合您 Mac 的 DMG（Apple 芯片选 arm64，Intel 选 amd64），打开后将应用拖入“应用程序”。",
-                                "fa": "فایل DMG مناسب مک خود را از صفحه انتشارها در GitHub دانلود کنید (arm64 برای Apple silicon و amd64 برای Intel)، آن را باز کنید و برنامه را به Applications منتقل کنید.",
-                                "fr": "Téléchargez le DMG pour votre Mac sur la page des versions sur GitHub (arm64 pour Apple silicon, amd64 pour Intel), ouvrez-le et glissez l'app dans Applications."
+                                "en": "Download the DMG for your Mac: Apple silicon is a Mac with an M1 chip or a newer one, Intel is an older Mac. Open the file and move the app to Applications.",
+                                "ru": "Скачайте DMG для вашего Mac: чип Apple стоит в Mac с M1 и новее, Intel в более старых Mac. Откройте файл и перенесите приложение в «Программы».",
+                                "zh": "下载适合您 Mac 的 DMG：配备 M1 或更新芯片的 Mac 选 Apple 芯片，较早的 Mac 选 Intel。打开文件，将应用拖入“应用程序”。",
+                                "fa": "فایل DMG مناسب مک خود را دانلود کنید: مک‌های دارای تراشه M1 و جدیدتر تراشه اپل دارند و مک‌های قدیمی‌تر اینتل. فایل را باز کنید و برنامه را به Applications منتقل کنید.",
+                                "fr": "Téléchargez le DMG pour votre Mac : puce Apple pour un Mac avec une puce M1 ou plus récente, Intel pour un Mac plus ancien. Ouvrez le fichier et glissez l'app dans Applications."
                             },
                             "buttons": [
                                 {
-                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest",
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-mac-arm64.dmg",
                                     "type": "external",
                                     "text": {
-                                        "en": "Download from GitHub",
-                                        "ru": "Скачать с GitHub",
-                                        "zh": "从 GitHub 下载",
-                                        "fa": "دانلود از GitHub",
-                                        "fr": "Télécharger depuis GitHub"
+                                        "en": "Mac with Apple silicon",
+                                        "ru": "Mac с чипом Apple",
+                                        "zh": "Apple 芯片的 Mac",
+                                        "fa": "مک با تراشه اپل",
+                                        "fr": "Mac avec puce Apple"
                                     },
-                                    "svgIconKey": "ExternalLink"
+                                    "svgIconKey": "DownloadIcon"
+                                },
+                                {
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-mac-x64.dmg",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "Mac with Intel",
+                                        "ru": "Mac с Intel",
+                                        "zh": "Intel 芯片的 Mac",
+                                        "fa": "مک با اینتل",
+                                        "fr": "Mac avec Intel"
+                                    },
+                                    "svgIconKey": "DownloadIcon"
                                 }
                             ]
                         },
@@ -649,24 +661,24 @@
                                 "fr": "Installation de l'application"
                             },
                             "description": {
-                                "en": "Download the Windows installer (the file whose name ends in .msi or .exe) from the releases page on GitHub and run it.",
-                                "ru": "Скачайте установщик для Windows (файл, имя которого заканчивается на .msi или .exe) со страницы релизов на GitHub и запустите его.",
-                                "zh": "在 GitHub 的发布页面下载 Windows 安装程序（文件名以 .msi 或 .exe 结尾）并运行。",
-                                "fa": "نصب‌کننده ویندوز (فایلی که نامش به .msi یا .exe ختم می‌شود) را از صفحه انتشارها در GitHub دانلود و اجرا کنید.",
-                                "fr": "Téléchargez l'installateur Windows (le fichier dont le nom se termine par .msi ou .exe) sur la page des versions sur GitHub et lancez-le."
+                                "en": "Download the installer and run it.",
+                                "ru": "Скачайте установщик и запустите его.",
+                                "zh": "下载安装程序并运行。",
+                                "fa": "نصب‌کننده را دانلود و اجرا کنید.",
+                                "fr": "Téléchargez l'installateur et lancez-le."
                             },
                             "buttons": [
                                 {
-                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest",
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-win-x64.exe",
                                     "type": "external",
                                     "text": {
-                                        "en": "Download from GitHub",
-                                        "ru": "Скачать с GitHub",
-                                        "zh": "从 GitHub 下载",
-                                        "fa": "دانلود از GitHub",
-                                        "fr": "Télécharger depuis GitHub"
+                                        "en": "Download the installer",
+                                        "ru": "Скачать установщик",
+                                        "zh": "下载安装程序",
+                                        "fa": "دانلود نصب‌کننده",
+                                        "fr": "Télécharger l'installateur"
                                     },
-                                    "svgIconKey": "ExternalLink"
+                                    "svgIconKey": "DownloadIcon"
                                 }
                             ]
                         },
@@ -751,24 +763,24 @@
                                 "fr": "Installation de l'application"
                             },
                             "description": {
-                                "en": "Download the AppImage for your computer from the releases page on GitHub (amd64 for most PCs, arm64 for ARM), make it executable and start it once.",
-                                "ru": "Скачайте AppImage для вашего компьютера со страницы релизов на GitHub (amd64 для большинства ПК, arm64 для ARM), сделайте файл исполняемым и запустите его один раз.",
-                                "zh": "在 GitHub 的发布页面下载适合您电脑的 AppImage（大多数电脑选 amd64，ARM 选 arm64），设为可执行并运行一次。",
-                                "fa": "فایل AppImage مناسب رایانه خود را از صفحه انتشارها در GitHub دانلود کنید (amd64 برای بیشتر رایانه‌ها، arm64 برای ARM)، آن را اجرایی کنید و یک بار اجرا کنید.",
-                                "fr": "Téléchargez l'AppImage pour votre ordinateur sur la page des versions sur GitHub (amd64 pour la plupart des PC, arm64 pour ARM), rendez-le exécutable et lancez-le une fois."
+                                "en": "Download the AppImage (for 64-bit Intel and AMD computers), make it executable and start it once.",
+                                "ru": "Скачайте AppImage (для 64-разрядных компьютеров на Intel и AMD), сделайте файл исполняемым и запустите его один раз.",
+                                "zh": "下载 AppImage（适用于 64 位 Intel 和 AMD 电脑），设为可执行并运行一次。",
+                                "fa": "فایل AppImage را دانلود کنید (برای رایانه‌های ۶۴ بیتی Intel و AMD)، آن را اجرایی کنید و یک بار اجرا کنید.",
+                                "fr": "Téléchargez l'AppImage (pour les ordinateurs Intel et AMD 64 bits), rendez-le exécutable et lancez-le une fois."
                             },
                             "buttons": [
                                 {
-                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest",
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-linux-x64.AppImage",
                                     "type": "external",
                                     "text": {
-                                        "en": "Download from GitHub",
-                                        "ru": "Скачать с GitHub",
-                                        "zh": "从 GitHub 下载",
-                                        "fa": "دانلود از GitHub",
-                                        "fr": "Télécharger depuis GitHub"
+                                        "en": "Download the AppImage",
+                                        "ru": "Скачать AppImage",
+                                        "zh": "下载 AppImage",
+                                        "fa": "دانلود AppImage",
+                                        "fr": "Télécharger l'AppImage"
                                     },
-                                    "svgIconKey": "ExternalLink"
+                                    "svgIconKey": "DownloadIcon"
                                 }
                             ]
                         },
