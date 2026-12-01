@@ -54,6 +54,12 @@
             "author": "mugenme",
             "url": "https://raw.githubusercontent.com/remnawave/templates/refs/heads/main/by-mugenme/subscription-page/incy-happ-flclashx.json",
             "type": "SUBPAGE_CONFIG"
+        },
+        {
+            "name": "Ghostlane Only Subscription Page Config",
+            "author": "ghostlane-project",
+            "url": "https://raw.githubusercontent.com/remnawave/templates/refs/heads/main/by-ghostlane/subscription-page/ghostlane-only.json",
+            "type": "SUBPAGE_CONFIG"
         }
     ]
 }
