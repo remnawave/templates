@@ -138,7 +138,7 @@ dns:
       - system
     rule-set:oisd_big,win-spy: 
       - rcode://success
-    "rule-set:geosite-ru,geosite-ru-2,ai-ru,steam,rockstar,epicgames,gog,riot": *dns_ru
+    "rule-set:geosite-ru,geosite-ru-2,ai-ru": *dns_ru
 
 proxies:
   - name: DNS-OUT
@@ -166,6 +166,7 @@ rule-providers:
   quic: {<<: *quic}
 
 # Ads
+  yandex_metrika: {<<: *rp_domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/yandex%40telemetry.mrs}
   oisd_big : {<<: *rp_domain, url: https://github.com/legiz-ru/mihomo-rule-sets/raw/main/oisd/big.mrs}
   win-spy: {<<: *rp_domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/win-spy.mrs}
 
@@ -213,13 +214,6 @@ rule-providers:
 # AI
   ai-ru: {<<: *rp_domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-ru.mrs}
 
-# Games Companies
-  steam: {<<: *rp_domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/steam.mrs}
-  rockstar: {<<: *rp_domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/rockstar.mrs}
-  epicgames: {<<: *rp_domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/epicgames.mrs}
-  gog: {<<: *rp_domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/gog.mrs}
-  riot: {<<: *rp_domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/riot.mrs}
-
 # Games
   games-direct: {<<: *rp_classical, url: https://github.com/legiz-ru/mihomo-rule-sets/raw/main/other/games-direct.yaml}
   roblox: {<<: *rp_domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/roblox.mrs}
@@ -233,15 +227,16 @@ rules:
   # QUIC aka Huinya ebannaya
   - RULE-SET,quic,REJECT-DROP
   # Ads
+  - RULE-SET,yandex_metrika,DIRECT
   - RULE-SET,win-spy,REJECT
   - RULE-SET,oisd_big,REJECT
   # Torrent
   - OR,((RULE-SET,torrent-clients),(RULE-SET,torrent-trackers)),DIRECT
   # Russian Domains & IPs
-  - OR,((RULE-SET,geosite-ru),(RULE-SET,geoip-ru)),DIRECT
-  - OR,((RULE-SET,geosite-ru-2),(RULE-SET,geoip-ru-2)),DIRECT
+  - OR,((RULE-SET,geosite-ru),(RULE-SET,geoip-ru),(RULE-SET,geosite-ru-2),(RULE-SET,geoip-ru-2),(RULE-SET,ai-ru)),DIRECT
   # ASN | RU
     # CDN
+  - RULE-SET,as-ngenix,DIRECT
   - RULE-SET,as-ddosguard,DIRECT
   - RULE-SET,as-curator@ru,DIRECT
   - RULE-SET,as-stormwall@ru,DIRECT
@@ -256,7 +251,6 @@ rules:
   - RULE-SET,as-cdn,⚫ VPN
   # Services
     # PROCESS-NAME
-  - PROCESS-NAME-WILDCARD,*teamspeak*,DIRECT
   - PROCESS-NAME-WILDCARD,*ayugram*,⚫ VPN
   - PROCESS-NAME-WILDCARD,*youtube*,⚫ VPN
   - PROCESS-NAME-WILDCARD,*telegram*,⚫ VPN
@@ -266,10 +260,6 @@ rules:
   - RULE-SET,telegram,⚫ VPN
   - OR,((RULE-SET,discord),(RULE-SET,discord-voice)),⚫ VPN
   - OR,((RULE-SET,companies),(RULE-SET,companies-ip)),⚫ VPN
-  # AI
-  - RULE-SET,ai-ru,DIRECT
-  # Games Companies
-  - OR,((RULE-SET,steam),(RULE-SET,rockstar),(RULE-SET,epicgames),(RULE-SET,gog),(RULE-SET,riot)),DIRECT
   # Games
   - RULE-SET,roblox,⚫ VPN
   - RULE-SET,games-direct,DIRECT
