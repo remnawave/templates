@@ -1,0 +1,843 @@
+{
+    "version": "1",
+    "locales": [
+        "en",
+        "ru",
+        "zh",
+        "fa",
+        "fr"
+    ],
+    "brandingSettings": {
+        "title": "Subscription",
+        "logoUrl": "https://docs.rw/img/logo.svg",
+        "supportUrl": "https://dummy.docs.rw"
+    },
+    "baseSettings": {
+        "metaTitle": "Subscription",
+        "metaDescription": "Subscription",
+        "showConnectionKeys": false,
+        "hideGetLinkButton": false
+    },
+    "uiConfig": {
+        "subscriptionInfoBlockType": "expanded",
+        "installationGuidesBlockType": "cards"
+    },
+    "baseTranslations": {
+        "installationGuideHeader": {
+            "en": "Installation",
+            "ru": "Установка",
+            "fa": "نصب",
+            "fr": "Installation",
+            "zh": "安装"
+        },
+        "connectionKeysHeader": {
+            "en": "Connection Keys",
+            "ru": "Ключи подключения",
+            "fa": "کلیدهای اتصال",
+            "fr": "Clés de connexion",
+            "zh": "连接密钥"
+        },
+        "linkCopied": {
+            "en": "Link copied",
+            "ru": "Ссылка скопирована",
+            "fr": "Lien copié",
+            "fa": "لینک کپی شد",
+            "zh": "链接已复制"
+        },
+        "linkCopiedToClipboard": {
+            "en": "Link copied to clipboard",
+            "ru": "Ссылка скопирована в буфер обмена",
+            "fr": "Lien copié dans le presse-papiers",
+            "fa": "لینک به کلیپ‌بورد کپی شد",
+            "zh": "链接已复制到剪贴板"
+        },
+        "getLink": {
+            "en": "Get Link",
+            "ru": "Получение ссылки",
+            "fr": "Obtenir le lien",
+            "fa": "دریافت لینک",
+            "zh": "获取链接"
+        },
+        "scanQrCode": {
+            "en": "Scan the QR code above in the client",
+            "ru": "Отсканируйте QR-код в приложении",
+            "fr": "Scannez le code QR dans l'application",
+            "fa": "کد QR بالا را در کلاینت اسکن کنید",
+            "zh": "在客户端中扫描上方二维码"
+        },
+        "scanQrCodeDescription": {
+            "en": "Easily add the subscription to any client. There's another option: copy the link below and paste it into the client",
+            "ru": "Простое добавление подписки в любой клиент. Есть и другой вариант: скопируйте ссылку ниже и вставьте в клиент.",
+            "fr": "Ajoutez facilement l'abonnement à n'importe quel client. Vous pouvez aussi copier le lien ci-dessous et le coller dans le client.",
+            "fa": "افزودن آسان اشتراک به هر کلاینت. گزینه دیگری هم وجود دارد: لینک زیر را کپی کرده و در کلاینت جای‌گذاری کنید",
+            "zh": "轻松将订阅添加到任何客户端。还有另一种选择：复制下面的链接并粘贴到客户端中"
+        },
+        "copyLink": {
+            "en": "Copy link",
+            "ru": "Скопировать ссылку",
+            "fr": "Copier le lien",
+            "fa": "کپی لینک",
+            "zh": "复制链接"
+        },
+        "name": {
+            "en": "Username",
+            "ru": "Имя пользователя",
+            "fr": "Nom d'utilisateur",
+            "fa": "نام کاربری",
+            "zh": "用户名"
+        },
+        "status": {
+            "en": "Status",
+            "ru": "Статус",
+            "fr": "Statut",
+            "fa": "وضعیت",
+            "zh": "状态"
+        },
+        "active": {
+            "en": "Active",
+            "ru": "Активна",
+            "fr": "Active",
+            "fa": "فعال",
+            "zh": "活跃"
+        },
+        "inactive": {
+            "en": "Inactive",
+            "ru": "Неактивна",
+            "fr": "Inactive",
+            "fa": "غیرفعال",
+            "zh": "未激活"
+        },
+        "expires": {
+            "en": "Expires",
+            "ru": "Истекает",
+            "fr": "Expire",
+            "fa": "منقضی می‌شود",
+            "zh": "到期时间"
+        },
+        "at": {
+            "en": "At",
+            "ru": "В",
+            "fr": "À",
+            "fa": "در",
+            "zh": "于"
+        },
+        "bandwidth": {
+            "en": "Bandwidth",
+            "ru": "Трафик",
+            "fr": "Bande passante",
+            "fa": "پهنای باند",
+            "zh": "流量"
+        },
+        "scanToImport": {
+            "en": "Scan to import this key",
+            "ru": "Отсканируйте QR-код для импорта ключа",
+            "fr": "Scannez le code QR pour importer cette clé",
+            "fa": "برای وارد کردن این کلید اسکن کنید",
+            "zh": "扫描以导入此密钥"
+        },
+        "expiresIn": {
+            "en": "Expires",
+            "ru": "Истекает",
+            "fr": "Expire",
+            "fa": "منقضی می‌شود در",
+            "zh": "后到期"
+        },
+        "expired": {
+            "en": "Expired",
+            "ru": "Истекла",
+            "fr": "Expirée",
+            "fa": "منقضی شده در",
+            "zh": "已于"
+        },
+        "unknown": {
+            "en": "Unknown",
+            "ru": "Неизвестно",
+            "fr": "Inconnu",
+            "fa": "نامعلوم",
+            "zh": "未知"
+        },
+        "indefinitely": {
+            "en": "Indefinitely",
+            "ru": "Бессрочно",
+            "fr": "Indéfiniment",
+            "fa": "هیچوقت",
+            "zh": "永久"
+        }
+    },
+    "svgLibrary": {
+        "TV": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0\n      0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"><path\n      stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M3 7m0 2a2 2 0 0 1 2 -2h14a2\n      2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z\" /><path d=\"M16 3l-4 4l-4\n      -4\" /></svg>",
+        "Plus": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\"\n            viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"\n            stroke-linecap=\"round\" stroke-linejoin=\"round\"><path stroke=\"none\" d=\"M0 0h24v24H0z\"\n            fill=\"none\"/><path d=\"M12 5v14\" /><path d=\"M5 12h14\" /></svg>",
+        "Check": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0\n          0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"\n          stroke-linejoin=\"round\"><path\n          stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M5 12l5 5l10 -10\"\n          /></svg>",
+        "macOS": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0\n      0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"><path\n      stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M3 4m0 1a1 1 0 0 1 1 -1h16a1\n      1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1z\" /><path d=\"M7 8v1\" /><path\n      d=\"M17 8v1\" /><path d=\"M12.5 4c-.654 1.486 -1.26 3.443 -1.5 9h2.5c-.19 2.867\n      .094 5.024 .5 7\" /><path d=\"M7 15.5c3.667 2 6.333 2 10 0\" /></svg>",
+        "Ubuntu": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M12 5m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /><path d=\"M17.723 7.41a7.992 7.992 0 0 0 -3.74 -2.162m-3.971 0a7.993 7.993 0 0 0 -3.789 2.216m-1.881 3.215a8 8 0 0 0 -.342 2.32c0 .738 .1 1.453 .287 2.132m1.96 3.428a7.993 7.993 0 0 0 3.759 2.19m4 0a7.993 7.993 0 0 0 3.747 -2.186m1.962 -3.43a8.008 8.008 0 0 0 .287 -2.131c0 -.764 -.107 -1.503 -.307 -2.203\" /><path d=\"M5 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /><path d=\"M19 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /></svg>",
+        "Android": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0\n      0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"><path\n      stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M4 10l0 6\" /><path d=\"M20\n      10l0 6\" /><path d=\"M7 9h10v8a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-8a5 5 0 0 1\n      10 0\" /><path d=\"M8 3l1 2\" /><path d=\"M16 3l-1 2\" /><path d=\"M9 18l0 3\" /><path\n      d=\"M15 18l0 3\" /></svg>",
+        "Windows": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0\n      0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"><path\n      stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M17.8 20l-12 -1.5c-1 -.1\n      -1.8 -.9 -1.8 -1.9v-9.2c0 -1 .8 -1.8 1.8 -1.9l12 -1.5c1.2 -.1 2.2 .8 2.2 1.9v12.1c0\n      1.2 -1.1 2.1 -2.2 1.9z\" /><path d=\"M12 5l0 14\" /><path d=\"M4 12l16 0\" /></svg>",
+        "AppleIcon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0\n      0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"><path\n      stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M8.286 7.008c-3.216 0\n      -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538\n      3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011\n      -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.606\n      -3.162 -2.113 -3.75 -2.153c-1.535 -.12 -3.032 1.077 -3.75 1.077c-.729 0 -2.036\n      -1.077 -3.214 -1.077z\" /><path d=\"M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2\" /></svg>",
+        "DownloadIcon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0\n          0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"\n          stroke-linejoin=\"round\"><path\n          stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M4 17v2a2 2 0 0 0\n          2 2h12a2 2 0 0 0 2 -2v-2\" /><path d=\"M7 11l5 5l5 -5\" /><path d=\"M12 4l0\n          12\" /></svg>",
+        "ExternalLink": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\"\n            viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"\n            stroke-linecap=\"round\" stroke-linejoin=\"round\"><path stroke=\"none\" d=\"M0\n            0h24v24H0z\" fill=\"none\"/><path d=\"M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0\n            2 2h10a2 2 0 0 0 2 -2v-6\" /><path d=\"M11 13l9 -9\" /><path d=\"M15 4h5v5\"\n            /></svg>",
+        "CloudDownload": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0\n          0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"\n          stroke-linejoin=\"round\"><path\n          stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M19 18a3.5 3.5 0 0\n          0 0 -7h-1a5 4.5 0 0 0 -11 -2a4.6 4.4 0 0 0 -2.1 8.4\" /><path d=\"M12 13l0\n          9\" /><path d=\"M9 19l3 3l3 -3\" /></svg>",
+        "Ghostlane": "<svg width=\"50\" height=\"50\" viewBox=\"0 0 50 50\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6.95 28.54L36.1 10.33\" stroke=\"#FAFAFA\" stroke-width=\"2.34\" stroke-linecap=\"round\"/>\n<path d=\"M13.9 39.67L43.05 21.46\" stroke=\"#FAFAFA\" stroke-width=\"2.34\" stroke-linecap=\"round\"/>\n<circle cx=\"13.63\" cy=\"32.1\" r=\"2.5\" fill=\"#FAFAFA\" fill-opacity=\"0.3\"/>\n<circle cx=\"21.79\" cy=\"27\" r=\"3.12\" fill=\"#FAFAFA\" fill-opacity=\"0.62\"/>\n<circle cx=\"32.29\" cy=\"20.45\" r=\"4.06\" fill=\"#FAFAFA\"/>\n</svg>"
+    },
+    "platforms": {
+        "ios": {
+            "displayName": {
+                "en": "iOS",
+                "ru": "iOS",
+                "zh": "iOS",
+                "fa": "iOS",
+                "fr": "iOS"
+            },
+            "svgIconKey": "AppleIcon",
+            "apps": [
+                {
+                    "name": "Ghostlane",
+                    "svgIconKey": "Ghostlane",
+                    "featured": false,
+                    "blocks": [
+                        {
+                            "svgIconKey": "DownloadIcon",
+                            "svgIconColor": "violet",
+                            "title": {
+                                "en": "App Installation",
+                                "ru": "Установка приложения",
+                                "zh": "应用安装",
+                                "fa": "نصب برنامه",
+                                "fr": "Installation de l'application"
+                            },
+                            "description": {
+                                "en": "Install the app from the App Store. If the App Store does not show it, install it through TestFlight.",
+                                "ru": "Установите приложение из App Store. Если App Store его не показывает, установите через TestFlight.",
+                                "zh": "从 App Store 安装应用。如果在 App Store 中找不到，请通过 TestFlight 安装。",
+                                "fa": "برنامه را از اپ استور نصب کنید. اگر اپ استور آن را نشان نمی‌دهد، از طریق TestFlight نصب کنید.",
+                                "fr": "Installez l'app depuis l'App Store. Si l'App Store ne l'affiche pas, installez-la via TestFlight."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "https://apps.apple.com/app/id6795355210",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "App Store",
+                                        "ru": "App Store",
+                                        "zh": "App Store",
+                                        "fa": "اپ استور",
+                                        "fr": "App Store"
+                                    },
+                                    "svgIconKey": "ExternalLink"
+                                },
+                                {
+                                    "link": "https://testflight.apple.com/join/sU7aTHQv",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "TestFlight",
+                                        "ru": "TestFlight",
+                                        "zh": "TestFlight",
+                                        "fa": "TestFlight",
+                                        "fr": "TestFlight"
+                                    },
+                                    "svgIconKey": "ExternalLink"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "CloudDownload",
+                            "svgIconColor": "cyan",
+                            "title": {
+                                "en": "Add the server list",
+                                "ru": "Добавление списка серверов",
+                                "zh": "添加服务器列表",
+                                "fa": "افزودن فهرست سرورها",
+                                "fr": "Ajout de la liste de serveurs"
+                            },
+                            "description": {
+                                "en": "Click the button below: the app opens and adds the server list.",
+                                "ru": "Нажмите кнопку ниже: приложение откроется и добавит список серверов.",
+                                "zh": "点击下方按钮：应用会打开并添加服务器列表。",
+                                "fa": "روی دکمه زیر کلیک کنید: برنامه باز می‌شود و فهرست سرورها را اضافه می‌کند.",
+                                "fr": "Cliquez sur le bouton ci-dessous : l'app s'ouvre et ajoute la liste de serveurs."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "ghostlane://add/{{SUBSCRIPTION_LINK}}",
+                                    "type": "subscriptionLink",
+                                    "text": {
+                                        "en": "Add to Ghostlane",
+                                        "ru": "Добавить в Ghostlane",
+                                        "zh": "添加到 Ghostlane",
+                                        "fa": "افزودن به Ghostlane",
+                                        "fr": "Ajouter à Ghostlane"
+                                    },
+                                    "svgIconKey": "Plus"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "Check",
+                            "svgIconColor": "teal",
+                            "title": {
+                                "en": "Connect and use",
+                                "ru": "Подключение и использование",
+                                "zh": "连接并使用",
+                                "fa": "متصل شوید و استفاده کنید",
+                                "fr": "Connexion et utilisation"
+                            },
+                            "description": {
+                                "en": "Choose a server in the list and press the connect button. If a server does not answer, choose another one from the list.",
+                                "ru": "Выберите сервер в списке и нажмите кнопку подключения. Если сервер не отвечает, выберите другой из списка.",
+                                "zh": "在列表中选择一个服务器，然后点击连接按钮。如果服务器没有响应，请从列表中选择另一个。",
+                                "fa": "یک سرور را از فهرست انتخاب کنید و دکمه اتصال را بزنید. اگر سروری پاسخ نمی‌دهد، سرور دیگری را از فهرست انتخاب کنید.",
+                                "fr": "Choisissez un serveur dans la liste et appuyez sur le bouton de connexion. Si un serveur ne répond pas, choisissez-en un autre dans la liste."
+                            },
+                            "buttons": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "android": {
+            "displayName": {
+                "en": "Android",
+                "ru": "Android",
+                "zh": "Android",
+                "fa": "Android",
+                "fr": "Android"
+            },
+            "svgIconKey": "Android",
+            "apps": [
+                {
+                    "name": "Ghostlane",
+                    "svgIconKey": "Ghostlane",
+                    "featured": false,
+                    "blocks": [
+                        {
+                            "svgIconKey": "DownloadIcon",
+                            "svgIconColor": "violet",
+                            "title": {
+                                "en": "App Installation",
+                                "ru": "Установка приложения",
+                                "zh": "应用安装",
+                                "fa": "نصب برنامه",
+                                "fr": "Installation de l'application"
+                            },
+                            "description": {
+                                "en": "Install the app from Google Play. If Google Play is not working, download the APK and open it to install the app.",
+                                "ru": "Установите приложение из Google Play. Если Google Play не работает, скачайте APK и откройте его, чтобы установить приложение.",
+                                "zh": "从 Google Play 安装应用。如果 Google Play 无法使用，请下载 APK 并打开它来安装应用。",
+                                "fa": "برنامه را از Google Play نصب کنید. اگر Google Play کار نمی‌کند، فایل APK را دانلود کنید و برای نصب برنامه آن را باز کنید.",
+                                "fr": "Installez l'app depuis Google Play. Si Google Play ne fonctionne pas, téléchargez l'APK et ouvrez-le pour installer l'app."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "https://play.google.com/store/apps/details?id=org.proofkit.app",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "Open in Google Play",
+                                        "ru": "Открыть в Google Play",
+                                        "zh": "在 Google Play 打开",
+                                        "fa": "باز کردن در Google Play",
+                                        "fr": "Ouvrir dans Google Play"
+                                    },
+                                    "svgIconKey": "ExternalLink"
+                                },
+                                {
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-universal.apk",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "Download the APK",
+                                        "ru": "Скачать APK",
+                                        "zh": "下载 APK",
+                                        "fa": "دانلود APK",
+                                        "fr": "Télécharger l'APK"
+                                    },
+                                    "svgIconKey": "DownloadIcon"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "CloudDownload",
+                            "svgIconColor": "cyan",
+                            "title": {
+                                "en": "Add the server list",
+                                "ru": "Добавление списка серверов",
+                                "zh": "添加服务器列表",
+                                "fa": "افزودن فهرست سرورها",
+                                "fr": "Ajout de la liste de serveurs"
+                            },
+                            "description": {
+                                "en": "Click the button below: the app opens and adds the server list.",
+                                "ru": "Нажмите кнопку ниже: приложение откроется и добавит список серверов.",
+                                "zh": "点击下方按钮：应用会打开并添加服务器列表。",
+                                "fa": "روی دکمه زیر کلیک کنید: برنامه باز می‌شود و فهرست سرورها را اضافه می‌کند.",
+                                "fr": "Cliquez sur le bouton ci-dessous : l'app s'ouvre et ajoute la liste de serveurs."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "ghostlane://add/{{SUBSCRIPTION_LINK}}",
+                                    "type": "subscriptionLink",
+                                    "text": {
+                                        "en": "Add to Ghostlane",
+                                        "ru": "Добавить в Ghostlane",
+                                        "zh": "添加到 Ghostlane",
+                                        "fa": "افزودن به Ghostlane",
+                                        "fr": "Ajouter à Ghostlane"
+                                    },
+                                    "svgIconKey": "Plus"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "Check",
+                            "svgIconColor": "teal",
+                            "title": {
+                                "en": "Connect and use",
+                                "ru": "Подключение и использование",
+                                "zh": "连接并使用",
+                                "fa": "متصل شوید و استفاده کنید",
+                                "fr": "Connexion et utilisation"
+                            },
+                            "description": {
+                                "en": "Choose a server in the list and press the connect button. If a server does not answer, choose another one from the list.",
+                                "ru": "Выберите сервер в списке и нажмите кнопку подключения. Если сервер не отвечает, выберите другой из списка.",
+                                "zh": "在列表中选择一个服务器，然后点击连接按钮。如果服务器没有响应，请从列表中选择另一个。",
+                                "fa": "یک سرور را از فهرست انتخاب کنید و دکمه اتصال را بزنید. اگر سروری پاسخ نمی‌دهد، سرور دیگری را از فهرست انتخاب کنید.",
+                                "fr": "Choisissez un serveur dans la liste et appuyez sur le bouton de connexion. Si un serveur ne répond pas, choisissez-en un autre dans la liste."
+                            },
+                            "buttons": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "androidTV": {
+            "displayName": {
+                "en": "Android TV",
+                "ru": "Android TV",
+                "zh": "Android TV",
+                "fa": "Android TV",
+                "fr": "Android TV"
+            },
+            "svgIconKey": "TV",
+            "apps": [
+                {
+                    "name": "Ghostlane",
+                    "svgIconKey": "Ghostlane",
+                    "featured": false,
+                    "blocks": [
+                        {
+                            "svgIconKey": "DownloadIcon",
+                            "svgIconColor": "violet",
+                            "title": {
+                                "en": "App Installation",
+                                "ru": "Установка приложения",
+                                "zh": "应用安装",
+                                "fa": "نصب برنامه",
+                                "fr": "Installation de l'application"
+                            },
+                            "description": {
+                                "en": "Install the app on the TV from Google Play, or download the APK and open it. It is the same app as on a phone.",
+                                "ru": "Установите приложение на телевизор из Google Play или скачайте APK и откройте его. Это то же приложение, что и на телефоне.",
+                                "zh": "在电视上从 Google Play 安装应用，或下载 APK 并打开它。它与手机上的应用是同一个。",
+                                "fa": "برنامه را از Google Play روی تلویزیون نصب کنید یا فایل APK را دانلود و باز کنید. این همان برنامه گوشی است.",
+                                "fr": "Installez l'app sur la TV depuis Google Play, ou téléchargez l'APK et ouvrez-le. C'est la même app que sur un téléphone."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "https://play.google.com/store/apps/details?id=org.proofkit.app",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "Open in Google Play",
+                                        "ru": "Открыть в Google Play",
+                                        "zh": "在 Google Play 打开",
+                                        "fa": "باز کردن در Google Play",
+                                        "fr": "Ouvrir dans Google Play"
+                                    },
+                                    "svgIconKey": "ExternalLink"
+                                },
+                                {
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-universal.apk",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "Download the APK",
+                                        "ru": "Скачать APK",
+                                        "zh": "下载 APK",
+                                        "fa": "دانلود APK",
+                                        "fr": "Télécharger l'APK"
+                                    },
+                                    "svgIconKey": "DownloadIcon"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "CloudDownload",
+                            "svgIconColor": "cyan",
+                            "title": {
+                                "en": "Add the server list",
+                                "ru": "Добавление списка серверов",
+                                "zh": "添加服务器列表",
+                                "fa": "افزودن فهرست سرورها",
+                                "fr": "Ajout de la liste de serveurs"
+                            },
+                            "description": {
+                                "en": "If this page is open on the TV, click the button below. If it is open on a phone: in Ghostlane on the TV choose “From your phone”, connect the phone to the same network as the TV, scan the code the TV shows, paste the link copied from this page and tap Send.",
+                                "ru": "Если эта страница открыта на телевизоре, нажмите кнопку ниже. Если на телефоне: в Ghostlane на телевизоре выберите «С телефона», подключите телефон к той же сети, что и телевизор, отсканируйте код с экрана телевизора, вставьте ссылку, скопированную с этой страницы, и нажмите «Отправить».",
+                                "zh": "如果此页面是在电视上打开的，请点击下方按钮。如果是在手机上打开的：在电视上的 Ghostlane 中选择“从手机发送”，将手机连接到与电视相同的网络，扫描电视上显示的二维码，粘贴从本页面复制的链接，然后点击发送。",
+                                "fa": "اگر این صفحه روی تلویزیون باز است، روی دکمه زیر کلیک کنید. اگر روی گوشی باز است: در Ghostlane روی تلویزیون «از گوشی» را انتخاب کنید، گوشی را به همان شبکه تلویزیون وصل کنید، کدی را که تلویزیون نشان می‌دهد اسکن کنید، لینک کپی‌شده از این صفحه را جای‌گذاری کنید و ارسال را بزنید.",
+                                "fr": "Si cette page est ouverte sur la TV, cliquez sur le bouton ci-dessous. Si elle est ouverte sur un téléphone : dans Ghostlane sur la TV, choisissez « From your phone », connectez le téléphone au même réseau que la TV, scannez le code affiché par la TV, collez le lien copié depuis cette page et appuyez sur Send."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "ghostlane://add/{{SUBSCRIPTION_LINK}}",
+                                    "type": "subscriptionLink",
+                                    "text": {
+                                        "en": "Add to Ghostlane",
+                                        "ru": "Добавить в Ghostlane",
+                                        "zh": "添加到 Ghostlane",
+                                        "fa": "افزودن به Ghostlane",
+                                        "fr": "Ajouter à Ghostlane"
+                                    },
+                                    "svgIconKey": "Plus"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "Check",
+                            "svgIconColor": "teal",
+                            "title": {
+                                "en": "Connect and use",
+                                "ru": "Подключение и использование",
+                                "zh": "连接并使用",
+                                "fa": "متصل شوید و استفاده کنید",
+                                "fr": "Connexion et utilisation"
+                            },
+                            "description": {
+                                "en": "Choose a server in the list and press the connect button. If a server does not answer, choose another one from the list.",
+                                "ru": "Выберите сервер в списке и нажмите кнопку подключения. Если сервер не отвечает, выберите другой из списка.",
+                                "zh": "在列表中选择一个服务器，然后点击连接按钮。如果服务器没有响应，请从列表中选择另一个。",
+                                "fa": "یک سرور را از فهرست انتخاب کنید و دکمه اتصال را بزنید. اگر سروری پاسخ نمی‌دهد، سرور دیگری را از فهرست انتخاب کنید.",
+                                "fr": "Choisissez un serveur dans la liste et appuyez sur le bouton de connexion. Si un serveur ne répond pas, choisissez-en un autre dans la liste."
+                            },
+                            "buttons": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "macos": {
+            "displayName": {
+                "en": "macOS",
+                "ru": "macOS",
+                "zh": "macOS",
+                "fa": "macOS",
+                "fr": "macOS"
+            },
+            "svgIconKey": "macOS",
+            "apps": [
+                {
+                    "name": "Ghostlane",
+                    "svgIconKey": "Ghostlane",
+                    "featured": false,
+                    "blocks": [
+                        {
+                            "svgIconKey": "DownloadIcon",
+                            "svgIconColor": "violet",
+                            "title": {
+                                "en": "App Installation",
+                                "ru": "Установка приложения",
+                                "zh": "应用安装",
+                                "fa": "نصب برنامه",
+                                "fr": "Installation de l'application"
+                            },
+                            "description": {
+                                "en": "Download the DMG for your Mac: Apple silicon is a Mac with an M1 chip or a newer one, Intel is an older Mac. Open the file and move the app to Applications.",
+                                "ru": "Скачайте DMG для вашего Mac: чип Apple стоит в Mac с M1 и новее, Intel в более старых Mac. Откройте файл и перенесите приложение в «Программы».",
+                                "zh": "下载适合您 Mac 的 DMG：配备 M1 或更新芯片的 Mac 选 Apple 芯片，较早的 Mac 选 Intel。打开文件，将应用拖入“应用程序”。",
+                                "fa": "فایل DMG مناسب مک خود را دانلود کنید: مک‌های دارای تراشه M1 و جدیدتر تراشه اپل دارند و مک‌های قدیمی‌تر اینتل. فایل را باز کنید و برنامه را به Applications منتقل کنید.",
+                                "fr": "Téléchargez le DMG pour votre Mac : puce Apple pour un Mac avec une puce M1 ou plus récente, Intel pour un Mac plus ancien. Ouvrez le fichier et glissez l'app dans Applications."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-mac-arm64.dmg",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "Mac with Apple silicon",
+                                        "ru": "Mac с чипом Apple",
+                                        "zh": "Apple 芯片的 Mac",
+                                        "fa": "مک با تراشه اپل",
+                                        "fr": "Mac avec puce Apple"
+                                    },
+                                    "svgIconKey": "DownloadIcon"
+                                },
+                                {
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-mac-x64.dmg",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "Mac with Intel",
+                                        "ru": "Mac с Intel",
+                                        "zh": "Intel 芯片的 Mac",
+                                        "fa": "مک با اینتل",
+                                        "fr": "Mac avec Intel"
+                                    },
+                                    "svgIconKey": "DownloadIcon"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "CloudDownload",
+                            "svgIconColor": "cyan",
+                            "title": {
+                                "en": "Add the server list",
+                                "ru": "Добавление списка серверов",
+                                "zh": "添加服务器列表",
+                                "fa": "افزودن فهرست سرورها",
+                                "fr": "Ajout de la liste de serveurs"
+                            },
+                            "description": {
+                                "en": "Click the button below: the app opens and adds the server list.",
+                                "ru": "Нажмите кнопку ниже: приложение откроется и добавит список серверов.",
+                                "zh": "点击下方按钮：应用会打开并添加服务器列表。",
+                                "fa": "روی دکمه زیر کلیک کنید: برنامه باز می‌شود و فهرست سرورها را اضافه می‌کند.",
+                                "fr": "Cliquez sur le bouton ci-dessous : l'app s'ouvre et ajoute la liste de serveurs."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "ghostlane://add/{{SUBSCRIPTION_LINK}}",
+                                    "type": "subscriptionLink",
+                                    "text": {
+                                        "en": "Add to Ghostlane",
+                                        "ru": "Добавить в Ghostlane",
+                                        "zh": "添加到 Ghostlane",
+                                        "fa": "افزودن به Ghostlane",
+                                        "fr": "Ajouter à Ghostlane"
+                                    },
+                                    "svgIconKey": "Plus"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "Check",
+                            "svgIconColor": "teal",
+                            "title": {
+                                "en": "Connect and use",
+                                "ru": "Подключение и использование",
+                                "zh": "连接并使用",
+                                "fa": "متصل شوید و استفاده کنید",
+                                "fr": "Connexion et utilisation"
+                            },
+                            "description": {
+                                "en": "Choose a server in the list and press the connect button. If a server does not answer, choose another one from the list.",
+                                "ru": "Выберите сервер в списке и нажмите кнопку подключения. Если сервер не отвечает, выберите другой из списка.",
+                                "zh": "在列表中选择一个服务器，然后点击连接按钮。如果服务器没有响应，请从列表中选择另一个。",
+                                "fa": "یک سرور را از فهرست انتخاب کنید و دکمه اتصال را بزنید. اگر سروری پاسخ نمی‌دهد، سرور دیگری را از فهرست انتخاب کنید.",
+                                "fr": "Choisissez un serveur dans la liste et appuyez sur le bouton de connexion. Si un serveur ne répond pas, choisissez-en un autre dans la liste."
+                            },
+                            "buttons": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "windows": {
+            "displayName": {
+                "en": "Windows",
+                "ru": "Windows",
+                "zh": "Windows",
+                "fa": "Windows",
+                "fr": "Windows"
+            },
+            "svgIconKey": "Windows",
+            "apps": [
+                {
+                    "name": "Ghostlane",
+                    "svgIconKey": "Ghostlane",
+                    "featured": false,
+                    "blocks": [
+                        {
+                            "svgIconKey": "DownloadIcon",
+                            "svgIconColor": "violet",
+                            "title": {
+                                "en": "App Installation",
+                                "ru": "Установка приложения",
+                                "zh": "应用安装",
+                                "fa": "نصب برنامه",
+                                "fr": "Installation de l'application"
+                            },
+                            "description": {
+                                "en": "Download the installer and run it.",
+                                "ru": "Скачайте установщик и запустите его.",
+                                "zh": "下载安装程序并运行。",
+                                "fa": "نصب‌کننده را دانلود و اجرا کنید.",
+                                "fr": "Téléchargez l'installateur et lancez-le."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-win-x64.exe",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "Download the installer",
+                                        "ru": "Скачать установщик",
+                                        "zh": "下载安装程序",
+                                        "fa": "دانلود نصب‌کننده",
+                                        "fr": "Télécharger l'installateur"
+                                    },
+                                    "svgIconKey": "DownloadIcon"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "CloudDownload",
+                            "svgIconColor": "cyan",
+                            "title": {
+                                "en": "Add the server list",
+                                "ru": "Добавление списка серверов",
+                                "zh": "添加服务器列表",
+                                "fa": "افزودن فهرست سرورها",
+                                "fr": "Ajout de la liste de serveurs"
+                            },
+                            "description": {
+                                "en": "Click the button below: the app opens and adds the server list.",
+                                "ru": "Нажмите кнопку ниже: приложение откроется и добавит список серверов.",
+                                "zh": "点击下方按钮：应用会打开并添加服务器列表。",
+                                "fa": "روی دکمه زیر کلیک کنید: برنامه باز می‌شود و فهرست سرورها را اضافه می‌کند.",
+                                "fr": "Cliquez sur le bouton ci-dessous : l'app s'ouvre et ajoute la liste de serveurs."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "ghostlane://add/{{SUBSCRIPTION_LINK}}",
+                                    "type": "subscriptionLink",
+                                    "text": {
+                                        "en": "Add to Ghostlane",
+                                        "ru": "Добавить в Ghostlane",
+                                        "zh": "添加到 Ghostlane",
+                                        "fa": "افزودن به Ghostlane",
+                                        "fr": "Ajouter à Ghostlane"
+                                    },
+                                    "svgIconKey": "Plus"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "Check",
+                            "svgIconColor": "teal",
+                            "title": {
+                                "en": "Connect and use",
+                                "ru": "Подключение и использование",
+                                "zh": "连接并使用",
+                                "fa": "متصل شوید و استفاده کنید",
+                                "fr": "Connexion et utilisation"
+                            },
+                            "description": {
+                                "en": "Choose a server in the list and press the connect button. If a server does not answer, choose another one from the list.",
+                                "ru": "Выберите сервер в списке и нажмите кнопку подключения. Если сервер не отвечает, выберите другой из списка.",
+                                "zh": "在列表中选择一个服务器，然后点击连接按钮。如果服务器没有响应，请从列表中选择另一个。",
+                                "fa": "یک سرور را از فهرست انتخاب کنید و دکمه اتصال را بزنید. اگر سروری پاسخ نمی‌دهد، سرور دیگری را از فهرست انتخاب کنید.",
+                                "fr": "Choisissez un serveur dans la liste et appuyez sur le bouton de connexion. Si un serveur ne répond pas, choisissez-en un autre dans la liste."
+                            },
+                            "buttons": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "linux": {
+            "displayName": {
+                "en": "Linux",
+                "ru": "Linux",
+                "zh": "Linux",
+                "fa": "Linux",
+                "fr": "Linux"
+            },
+            "svgIconKey": "Ubuntu",
+            "apps": [
+                {
+                    "name": "Ghostlane",
+                    "svgIconKey": "Ghostlane",
+                    "featured": false,
+                    "blocks": [
+                        {
+                            "svgIconKey": "DownloadIcon",
+                            "svgIconColor": "violet",
+                            "title": {
+                                "en": "App Installation",
+                                "ru": "Установка приложения",
+                                "zh": "应用安装",
+                                "fa": "نصب برنامه",
+                                "fr": "Installation de l'application"
+                            },
+                            "description": {
+                                "en": "Download the AppImage (for 64-bit Intel and AMD computers), make it executable and start it once.",
+                                "ru": "Скачайте AppImage (для 64-разрядных компьютеров на Intel и AMD), сделайте файл исполняемым и запустите его один раз.",
+                                "zh": "下载 AppImage（适用于 64 位 Intel 和 AMD 电脑），设为可执行并运行一次。",
+                                "fa": "فایل AppImage را دانلود کنید (برای رایانه‌های ۶۴ بیتی Intel و AMD)، آن را اجرایی کنید و یک بار اجرا کنید.",
+                                "fr": "Téléchargez l'AppImage (pour les ordinateurs Intel et AMD 64 bits), rendez-le exécutable et lancez-le une fois."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-linux-x64.AppImage",
+                                    "type": "external",
+                                    "text": {
+                                        "en": "Download the AppImage",
+                                        "ru": "Скачать AppImage",
+                                        "zh": "下载 AppImage",
+                                        "fa": "دانلود AppImage",
+                                        "fr": "Télécharger l'AppImage"
+                                    },
+                                    "svgIconKey": "DownloadIcon"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "CloudDownload",
+                            "svgIconColor": "cyan",
+                            "title": {
+                                "en": "Add the server list",
+                                "ru": "Добавление списка серверов",
+                                "zh": "添加服务器列表",
+                                "fa": "افزودن فهرست سرورها",
+                                "fr": "Ajout de la liste de serveurs"
+                            },
+                            "description": {
+                                "en": "Click the button below: the app opens and adds the server list. This works after the app has been started once from its AppImage.",
+                                "ru": "Нажмите кнопку ниже: приложение откроется и добавит список серверов. Это работает после того, как приложение один раз запущено из своего AppImage.",
+                                "zh": "点击下方按钮：应用会打开并添加服务器列表。应用从其 AppImage 启动过一次之后，此方法才会生效。",
+                                "fa": "روی دکمه زیر کلیک کنید: برنامه باز می‌شود و فهرست سرورها را اضافه می‌کند. این کار پس از یک بار اجرای برنامه از فایل AppImage آن کار می‌کند.",
+                                "fr": "Cliquez sur le bouton ci-dessous : l'app s'ouvre et ajoute la liste de serveurs. Cela fonctionne une fois l'app lancée depuis son AppImage."
+                            },
+                            "buttons": [
+                                {
+                                    "link": "ghostlane://add/{{SUBSCRIPTION_LINK}}",
+                                    "type": "subscriptionLink",
+                                    "text": {
+                                        "en": "Add to Ghostlane",
+                                        "ru": "Добавить в Ghostlane",
+                                        "zh": "添加到 Ghostlane",
+                                        "fa": "افزودن به Ghostlane",
+                                        "fr": "Ajouter à Ghostlane"
+                                    },
+                                    "svgIconKey": "Plus"
+                                }
+                            ]
+                        },
+                        {
+                            "svgIconKey": "Check",
+                            "svgIconColor": "teal",
+                            "title": {
+                                "en": "Connect and use",
+                                "ru": "Подключение и использование",
+                                "zh": "连接并使用",
+                                "fa": "متصل شوید و استفاده کنید",
+                                "fr": "Connexion et utilisation"
+                            },
+                            "description": {
+                                "en": "Choose a server in the list and press the connect button. If a server does not answer, choose another one from the list.",
+                                "ru": "Выберите сервер в списке и нажмите кнопку подключения. Если сервер не отвечает, выберите другой из списка.",
+                                "zh": "在列表中选择一个服务器，然后点击连接按钮。如果服务器没有响应，请从列表中选择另一个。",
+                                "fa": "یک سرور را از فهرست انتخاب کنید و دکمه اتصال را بزنید. اگر سروری پاسخ نمی‌دهد، سرور دیگری را از فهرست انتخاب کنید.",
+                                "fr": "Choisissez un serveur dans la liste et appuyez sur le bouton de connexion. Si un serveur ne répond pas, choisissez-en un autre dans la liste."
+                            },
+                            "buttons": []
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}
