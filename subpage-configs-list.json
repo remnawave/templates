@@ -54,6 +54,18 @@
             "author": "mugenme",
             "url": "https://raw.githubusercontent.com/remnawave/templates/refs/heads/main/by-mugenme/subscription-page/incy-happ-flclashx.json",
             "type": "SUBPAGE_CONFIG"
+        },
+        {
+            "name": "INCY and UXWay Subscription Page Config",
+            "author": "I22rusIBarney",
+            "url": "https://raw.githubusercontent.com/remnawave/templates/refs/heads/main/by-I22rusIBarney/subscription-page/incy-uxway.json",
+            "type": "SUBPAGE_CONFIG"
+        },
+        {
+            "name": "INCY, Happ and UXWay Subscription Page Config",
+            "author": "I22rusIBarney",
+            "url": "https://raw.githubusercontent.com/remnawave/templates/refs/heads/main/by-I22rusIBarney/subscription-page/incy-happ-uxway.json",
+            "type": "SUBPAGE_CONFIG"
         }
     ]
 }
